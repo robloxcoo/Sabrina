@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sabrina | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+--dark:#2e1065;
+--mid:#5b21b6;
+--light:#c4b5fd;
+--white:#ffffff;
+}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{
+font-family:'Fredoka',sans-serif;
+background:linear-gradient(135deg,var(--dark),var(--mid),var(--light),#fff);
+background-attachment:fixed;
+color:white;
+overflow-x:hidden;
+}
+nav{
+position:fixed;top:0;width:100%;
+background:rgba(46,16,101,.75);
+backdrop-filter:blur(10px);
+padding:15px 30px;
+display:flex;justify-content:space-between;align-items:center;
+z-index:1000;
+}
+nav a{color:white;text-decoration:none;margin:0 12px;font-weight:500}
+.hero{
+height:100vh;
+display:flex;flex-direction:column;justify-content:center;align-items:center;
+text-align:center;padding:20px;
+}
+.hero h1{font-size:clamp(5rem,12vw,10rem);text-shadow:0 0 20px rgba(255,255,255,.4)}
+.hero p{font-size:1.5rem;max-width:700px}
+.btn{
+display:inline-block;margin-top:20px;padding:14px 28px;
+background:white;color:var(--dark);border-radius:999px;
+text-decoration:none;font-weight:bold;
+}
+.section{padding:90px 8%}
+.card{
+background:rgba(255,255,255,.14);
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,255,255,.2);
+border-radius:28px;
+padding:28px;
+margin:20px 0;
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:20px;
+}
+h2{margin-bottom:20px;font-size:2.4rem}
+.timeline-item{margin-bottom:25px}
+.footer{text-align:center;padding:40px}
+.flower{
+position:fixed;
+top:-50px;
+font-size:28px;
+animation:fall linear infinite;
+pointer-events:none;
+}
+@keyframes fall{
+0%{transform:translateY(-50px) rotate(0deg)}
+100%{transform:translateY(110vh) rotate(360deg)}
+}
+
+.flower{
+position:fixed;
+top:-40px;
+font-size:24px;
+color:rgba(255,255,255,0.7);
+animation:fall linear infinite;
+pointer-events:none;
+z-index:999;
+}
+
+</style>
+</head>
+<body>
+
+<div class="flower" style="left:5%;animation-duration:12s">❀</div>
+<div class="flower" style="left:18%;animation-duration:16s">❀</div>
+<div class="flower" style="left:32%;animation-duration:10s">❀</div>
+<div class="flower" style="left:50%;animation-duration:14s">❀</div>
+<div class="flower" style="left:72%;animation-duration:11s">❀</div>
+<div class="flower" style="left:90%;animation-duration:15s">❀</div>
+
+
+<div class="flower" style="left:5%;animation-duration:12s"></div>
+<div class="flower" style="left:15%;animation-duration:18s"></div>
+<div class="flower" style="left:35%;animation-duration:10s"></div>
+<div class="flower" style="left:55%;animation-duration:14s"></div>
+<div class="flower" style="left:75%;animation-duration:11s"></div>
+<div class="flower" style="left:90%;animation-duration:16s"></div>
+
+<nav>
+<div><strong>Sabrina</strong></div>
+<div>
+<a href="#about">About</a>
+<a href="#academics">Academics</a>
+<a href="#experience">Experience</a>
+<a href="#leadership">Leadership</a>
+<a href="#sports">Sports</a>
+</div>
+</nav>
+
+<section class="hero">
+<h1>Sabrina</h1>
+<p>High Honor Roll Student • Programmer • Powerlifter • Animal Lover</p>
+<a class="btn" href="#about">Explore My Portfolio</a>
+</section>
+
+<section id="about" class="section">
+<div class="card">
+<h2> About Me</h2>
+<p>I'm Sabrina! A bubbly, positive, and hardworking student who loves animals, powerlifting, robotics, and spending time with my big family. I enjoy learning new things, helping others, and challenging myself to grow.</p>
+</div>
+</section>
+
+<section id="academics" class="section">
+<h2> Academics</h2>
+<div class="grid">
+<div class="card">
+<h3>Awards</h3>
+<p>High Honor Roll (2024–2026)</p>
+</div>
+<div class="card">
+<h3>Coursework</h3>
+<ul>
+<li>English 10</li>
+<li>AP Computer Science</li>
+<li>AP World History</li>
+<li>Algebra 2</li>
+<li>Spanish 2</li>
+<li>Chemistry</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="experience" class="section">
+<h2> Work Experience</h2>
+<div class="card timeline-item">
+<h3>ADSL — Caretaker & Sports Helper</h3>
+<p>June 2024 – August 2024</p>
+<p>Supervised children, organized sports activities, maintained attendance, managed scoreboards, and ensured a safe environment.</p>
+</div>
+<div class="card timeline-item">
+<h3>Catholic Charities — Volunteer Bagger</h3>
+<p>August 2024 – May 2025</p>
+<p>Packed food bags, supported weekly charity events, and helped distribute Thanksgiving supplies.</p>
+</div>
+<div class="card timeline-item">
+<h3>BCYF Condon Community Center — Receptionist</h3>
+<p>July 2025 – August 2025</p>
+<p>Welcomed visitors, managed sign-ins, tracked programs, and provided customer service.</p>
+</div>
+</section>
+
+<section id="leadership" class="section">
+<h2> Leadership</h2>
+<div class="card">
+<h3>Brooke High Robotics Club — Programmer</h3>
+<p>100+ hours dedicated to robotics, coding, competitions, and robot construction. Assisted with programming and troubleshooting during events.</p>
+</div>
+</section>
+
+<section id="sports" class="section">
+<h2> Sports</h2>
+<div class="card">
+<h3>Brooke High Powerlifting</h3>
+<p>Dedicated 6 hours per week to training and earned 2nd place in my weight category through hard work and determination.</p>
+</div>
+</section>
+
+<section class="section">
+<h2> Fun Facts</h2>
+<div class="grid">
+<div class="card"> Animal Lover</div>
+<div class="card"> Loves Purple</div>
+<div class="card"> Big Family</div>
+<div class="card"> Powerlifter</div>
+<div class="card"> Programmer</div>
+<div class="card"> Bubbly Personality</div>
+</div>
+</section>
+
+<div class="footer">
+ Built by Sabrina • Fredoka • Dark Purple Aesthetic 
+</div>
+
+</body>
+</html>
